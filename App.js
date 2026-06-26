@@ -20,10 +20,11 @@ export default function App() {
       {/* <Animacion5></Animacion5> */}
 
       {/* Animaciones Avance 1 */}
-      {/* <FlatListAnimated></FlatListAnimated> */}
+      <FlatListAnimated></FlatListAnimated>
       {/* <ImageAnimated></ImageAnimated> */}
       {/* <ScrollViewAnimated></ScrollViewAnimated> */}
-      <SectionListAnimated></SectionListAnimated>
+      {/* <SectionListAnimated></SectionListAnimated> */}
+
 
     </View>
   );
