@@ -9,6 +9,8 @@ import FlatListAnimated from './components/Animated-Avance-1/FlatListAnimated';
 import ImageAnimated from './components/Animated-Avance-1/ImageAnimated';
 import ScrollViewAnimated from './components/Animated-Avance-1/ScrollViewAnimated';
 import SectionListAnimated from './components/Animated-Avance-1/SectionListAnimated';
+import Animacion6 from './components/Animacion6';
+import AnimatedEjercicio from './components/AnimatedEjercicio';
 
 export default function App() {
   return (
@@ -20,10 +22,13 @@ export default function App() {
       {/* <Animacion5></Animacion5> */}
 
       {/* Animaciones Avance 1 */}
-      <FlatListAnimated></FlatListAnimated>
+      {/* <FlatListAnimated></FlatListAnimated> */}
       {/* <ImageAnimated></ImageAnimated> */}
       {/* <ScrollViewAnimated></ScrollViewAnimated> */}
       {/* <SectionListAnimated></SectionListAnimated> */}
+
+      {/* <Animacion6 /> */}
+      <AnimatedEjercicio />
 
 
     </View>
