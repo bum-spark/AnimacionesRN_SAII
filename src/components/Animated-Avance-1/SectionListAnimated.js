@@ -22,14 +22,12 @@ const SectionListAnimated = () => {
         },
     ];
 
-    // 1. Inicializamos la animación en 0
     const [animacion] = useState(new Animated.Value(0));
 
     useEffect(() => {
-        // 2. Disparamos la animación spring al cargar el componente
         Animated.spring(animacion, {
             toValue: 1,
-            friction: 4,      // Rebote elástico
+            friction: 4,
             tension: 20,
             useNativeDriver: true
         }).start();
@@ -45,10 +43,9 @@ const SectionListAnimated = () => {
                         <Text style={styles.title}>{item}</Text>
                     </View>
                 )}
-                // 3. Convertimos el Text de la cabecera en Animated.Text y le aplicamos escala y opacidad
                 renderSectionHeader={({ section: { title } }) => (
                     <Animated.Text style={[
-                        styles.header, 
+                        styles.header,
                         {
                             opacity: animacion,
                             transform: [{ scale: animacion }]
